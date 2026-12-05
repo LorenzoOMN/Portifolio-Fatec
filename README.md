@@ -1,50 +1,62 @@
-# Portfólio — Lorenzo
+# Portfólio — Lorenzo de Oliveira Milanelo Nogueira
 
-Portfólio acadêmico e profissional desenvolvido em HTML, CSS e JavaScript, publicado pelo GitHub Pages a partir da pasta `docs`.
+Portfólio acadêmico desenvolvido em HTML, CSS e JavaScript. O site é publicado pelo GitHub Pages a partir da pasta `docs` deste repositório institucional.
 
 ## Informações acadêmicas
 
 - **Aluno:** Lorenzo de Oliveira Milanelo Nogueira
 - **Instituição:** FATEC Jacareí
 - **Curso:** Desenvolvimento de Software Multiplataforma (DSM)
-- **Turma:** 1DSM
-- **Repositório:** https://github.com/LorenzoOMN/Portifolio-Fatec
+- **Turma:** 2DSM
+- **Repositório institucional:** https://github.com/fatec-jacarei-dsm-portfolio/ra2581392613016
+- **Portfólio institucional:** https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613016/
 
-## Sobre o portfólio
+## Apresentação e perfil
 
-O site apresenta minha trajetória acadêmica, habilidades e projetos desenvolvidos durante a formação e em experiências pessoais. A página foi organizada em seções:
+O portfólio reúne minha apresentação, formação, áreas de interesse, habilidades e projetos desenvolvidos durante a formação em Desenvolvimento de Software Multiplataforma. Também apresenta meus contatos profissionais.
 
-- Apresentação e perfil;
-- Sobre mim;
-- Formação;
-- Projetos acadêmicos do primeiro e do segundo semestre;
-- Projetos pessoais e experimentais;
-- Habilidades e tecnologias;
-- Contato.
-
-## Projetos acadêmicos em destaque
+## Projetos acadêmicos
 
 ### ABP — 1º semestre: Scrum Dungeon
 
-Portal de aprendizagem gamificado sobre metodologias ágeis, com conteúdos, desafios e acompanhamento de progresso.
+Portal educativo em formato de RPG para ensinar conceitos e práticas da metodologia Scrum por meio de etapas, desafios e avaliações.
 
-**Tecnologias:** HTML, CSS, JavaScript, EJS, Express, PostgreSQL e JWT.
+**Minha contribuição:** atuei como Scrum Master, auxiliando na organização do trabalho da equipe e na atualização das tarefas. Também desenvolvi telas da área administrativa e da funcionalidade de criptografia.
+
+**Tecnologias:** HTML, CSS, JavaScript, EJS, Node.js, Express, PostgreSQL e JWT.
+
+**Repositório:** https://github.com/LorenzoOMN/ABP_DSM1_
 
 ### ABP — 2º semestre: Atmos °
 
-Plataforma de monitoramento de serviços e visualização de indicadores de consumo energético e emissões de CO₂e.
+Plataforma web de monitoramento de serviços, com indicadores de consumo energético e estimativas de emissões de dióxido de carbono equivalente (CO₂e). O sistema apresenta informações em painéis, ranking, comparação e visualizações geográficas.
+
+**Minha contribuição:** desenvolvimento de interfaces e experiências de visualização, incluindo componentes de monitoramento, globo/mapa e telas de comparação e ranking.
 
 **Tecnologias:** React, TypeScript, Vite, CSS, Node.js, Express e PostgreSQL.
 
-> Os textos de contribuição, links dos repositórios e imagens dos projetos podem ser complementados/ajustados de acordo com a versão final apresentada pela equipe.
+**Repositório:** https://github.com/LorenzoOMN/greener
 
-## Pitch de apresentação
+> O repositório do segundo semestre mantém o nome técnico `greener`, mas o projeto é apresentado neste portfólio pela identidade atual **Atmos °**.
 
-Vídeo de apresentação pessoal e profissional, destacando minha trajetória acadêmica, habilidades e principais contribuições nas ABPs desenvolvidas durante o curso.
+## Projetos pessoais e experimentais
 
-**[▶ Assistir ao pitch — YouTube](https://youtu.be/q2DTzT8pifs)**
+O site também apresenta projetos de hardware e software, como console portátil, NeoPixel Game Cube, cofre eletrônico, ECOA e sistema para ateliê. Quando não há um repositório público específico associado ao projeto, o portfólio informa isso diretamente, sem direcionar para links fictícios.
 
-## Tecnologias utilizadas neste portfólio
+## Habilidades e tecnologias
+
+- **Front-end:** HTML, CSS, JavaScript, React e TypeScript
+- **Back-end e dados:** Node.js, Express, PostgreSQL e JWT
+- **Hardware:** Arduino, Raspberry Pi, NeoPixel e sensores
+- **Ferramentas:** Git, GitHub, Figma e Blender
+
+## Contato
+
+- **E-mail:** lorenzomilanelo2007@gmail.com
+- **GitHub:** https://github.com/LorenzoOMN
+- **LinkedIn:** https://www.linkedin.com/in/lorenzo-milanelo-81313538a/
+
+## Tecnologias utilizadas no portfólio
 
 - HTML5
 - CSS3
@@ -55,7 +67,7 @@ Vídeo de apresentação pessoal e profissional, destacando minha trajetória ac
 ## Estrutura do projeto
 
 ```text
-Portifolio-Fatec/
+ra2581392613016/
 ├── docs/
 │   ├── index.html
 │   ├── css/
@@ -72,25 +84,17 @@ Portifolio-Fatec/
 
 ## Publicação — GitHub Pages
 
-O GitHub Pages deve estar configurado para publicar a partir de:
+O repositório institucional deve publicar o conteúdo da branch `main`, pasta `/docs`. A URL institucional do site segue o endereço: https://fatec-jacarei-dsm-portfolio.github.io/ra2581392613016/
 
-1. Acesse **Settings** no repositório.
-2. Entre em **Pages**.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch principal (`master` ou `main`, conforme a configuração do repositório).
-5. Selecione a pasta **/docs** e salve.
+## Imagens
 
-Após o deploy, o portfólio ficará disponível no endereço institucional informado acima.
+As imagens temporárias estão em `docs/assets/images/`. Para substituí-las, adicione sua foto e as capturas dos projetos nessa pasta e atualize os atributos `src` indicados nos comentários de `docs/index.html`. Consulte `docs/assets/images/LEIA-ME.txt`.
 
-## Personalização antes da entrega
+## Pitch de apresentação
 
-- Adicionar sua foto em `docs/assets/images/` e atualizar o `src` da imagem de perfil em `docs/index.html`.
-- Adicionar a imagem do Scrum Dungeon e atualizar o `src` do projeto 1DSM.
-- Adicionar a imagem do Atmos ° e atualizar o `src` do projeto do segundo semestre.
-- Consulte `docs/assets/images/LEIA-ME.txt` para o passo a passo.
-- Atualizar os links de repositório dos projetos em `docs/index.html`.
-- Atualizar e-mail, GitHub e LinkedIn na seção de contato.
-- Conferir se a turma e o endereço institucional correspondem aos dados cadastrados pela FATEC.
+Um video publicado no YouTube, contendo um pequeno e breve pitch sobre mim e meu percurso, de aproximadamente 1 minuto.
+
+Link do pitch: https://youtu.be/q2DTzT8pifs
 
 ---
 
